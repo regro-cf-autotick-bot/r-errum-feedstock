@@ -3,7 +3,7 @@
 
 package:
   name: r-errum
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f3bc30bada57662335c7466fc23d361b91712c438b0e0c21db7f915841c13193
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
